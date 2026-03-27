@@ -46,6 +46,7 @@ nav a {
     display: flex;
     flex-direction: column;
     justify-content: center;
+![Percivon LinkedIn Banner](https://github.com/user-attachments/assets/559e81e8-dbc9-46de-b64b-d028584acb79)
 }
 
 .hero img {
